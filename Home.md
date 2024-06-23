@@ -1,0 +1,2 @@
+Welcome to the CS301MVP wiki!
+This is a college project and has been made public for marking purposes. Please note that it includes the Unreal marketplace package Spaceship Interior Environment set by Denys Rutkovskyi; please only pull if you have access to this asset pack. It's available for free on Epic.
